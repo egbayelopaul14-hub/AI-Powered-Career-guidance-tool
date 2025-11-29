@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Guidance Tool</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header>
+    <h1>AI-Powered Career Guidance Tool</h1>
+    <p>Personalized Career Recommendations</p>
+  </header>
+  <main>
+    <h2>Tell us about yourself</h2>
+    <form id="careerForm">
+      <label for="education">Education Level:</label>
+      <select id="education">
+        <option value="highschool">High School</option>
+        <option value="bachelor">Bachelor's Degree</option>
+        <option value="master">Master's Degree</option>
+        <option value="phd">PhD</option>
+      </select>
+
+```
+  <label>Skills:</label>
+  <div class="skills">
+    <label><input type="checkbox" value="programming"> Programming</label>
+    <label><input type="checkbox" value="data-analysis"> Data Analysis</label>
+    <label><input type="checkbox" value="design"> Design</label>
+    <label><input type="checkbox" value="marketing"> Marketing</label>
+    <label><input type="checkbox" value="finance"> Finance</label>
+    <label><input type="checkbox" value="cybersecurity"> Cybersecurity</label>
+    <label><input type="checkbox" value="engineering"> Engineering</label>
+  </div>
+
+  <label>Interests:</label>
+  <div class="interests">
+    <label><input type="checkbox" value="technology"> Technology</label>
+    <label><input type="checkbox" value="business"> Business</label>
+    <label><input type="checkbox" value="creative"> Creative Arts</label>
+    <label><input type="checkbox" value="research"> Research</label>
+    <label><input type="checkbox" value="finance"> Finance</label>
+  </div>
+
+  <button type="button" id="submitBtn">Get Recommendations</button>
+</form>
+
+<div class="result" id="result"></div>
+```
+
+  </main>
+  <script src="index.js"></script>
+</body>
+</html>

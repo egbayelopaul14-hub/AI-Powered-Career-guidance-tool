@@ -1,0 +1,76 @@
+body {
+font-family: Arial, sans-serif;
+background: #f0f2f5;
+margin: 0;
+padding: 0;
+}
+header {
+background-color: #0077cc;
+color: white;
+padding: 20px;
+text-align: center;
+}
+main {
+max-width: 800px;
+margin: 30px auto;
+background: white;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+h1, h2 {
+text-align: center;
+}
+label {
+display: block;
+margin-top: 15px;
+font-weight: bold;
+}
+input[type="text"], select {
+width: 100%;
+padding: 8px;
+margin-top: 5px;
+border-radius: 5px;
+border: 1px solid #ccc;
+}
+input[type="checkbox"] {
+margin-right: 5px;
+}
+.skills, .interests {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+gap: 5px;
+}
+button {
+background-color: #0077cc;
+color: white;
+padding: 10px 20px;
+border: none;
+border-radius: 5px;
+margin-top: 20px;
+cursor: pointer;
+}
+button:hover {
+background-color: #005fa3;
+}
+.result {
+margin-top: 30px;
+padding: 20px;
+background: #e7f3ff;
+border-left: 5px solid #0077cc;
+border-radius: 5px;
+}
+.career-card {
+margin-bottom: 15px;
+padding: 15px;
+background: #f7f9fc;
+border-radius: 5px;
+border: 1px solid #ddd;
+}
+.career-card h3 {
+margin: 0 0 10px 0;
+color: #0077cc;
+}
+.career-card p {
+margin: 5px 0;
+}
